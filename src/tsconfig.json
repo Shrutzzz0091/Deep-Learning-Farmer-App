@@ -1,0 +1,14 @@
+{
+
+
+    "compilerOptions": {
+      "module": "esnext", // Ensure ESNext modules are used
+      "target": "es6", // or 'esnext'
+      "moduleResolution": "node",
+      "jsx": "react-jsx",
+      "isolatedModules": false, // This should be false to avoid issues with module compilation
+      "strict": true, // This enables stricter type checking
+      "esModuleInterop": true
+    }
+  }
+ 
